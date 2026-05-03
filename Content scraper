@@ -1,0 +1,2 @@
+git remote set-url origin https://<your-token>@github.com/lewiscoughlan/marketingskills.git
+git push -u origin claude/instagram-reels-scraper-xYZIm
